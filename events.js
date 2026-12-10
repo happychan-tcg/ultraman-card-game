@@ -63,6 +63,7 @@ const events = [
 {date:"2027-01-22",time:"18:00",title:"チャレンジマッチ",store:"カードショップアビス",fee:"300円",capacity:"8名",note:""},
 {date:"2027-01-22",time:"18:30",title:"チャレンジマッチ",store:"TCバトロコ秋田駅前",fee:"100円",capacity:"8名",note:""},
 {date:"2027-01-23",time:"14:00",title:"SSSS.GRIDMAN交流会",store:"お宝弁財天 feat.パンドラ",fee:"関連商品500円以上購入",capacity:"8名",note:""},
+{date:"2027-01-23",time:"13:30",title:"交流会（非公認）",store:"TCバトロコ秋田駅前",fee:"300円(中学生以下は100円)",capacity:"32名",note:"はっぴぃ主催"},
 {date:"2027-01-23",time:"15:30",title:"ギャラクシーカップ",store:"TCバトロコ秋田駅前",fee:"100円",capacity:"16名",note:""},
 {date:"2027-01-24",time:"14:00",title:"チャレンジマッチ",store:"お宝弁財天 feat.パンドラ",fee:"関連商品500円以上購入",capacity:"8名",note:""},
 {date:"2027-01-24",time:"16:00",title:"ギャラクシーカップ",store:"お宝弁財天 feat.パンドラ",fee:"関連商品700円以上購入",capacity:"16名",note:""},
